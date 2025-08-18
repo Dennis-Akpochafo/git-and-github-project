@@ -1,0 +1,24 @@
+
+
+ document.addEventListener("DOMContentLoaded", function () {
+  const sideBarElem = document.querySelector(".sidebar");
+  if (sideBarElem) sideBarElem.style.color = "blue";
+ })
+
+ document.addEventListener("DOMContentLoaded", function () {
+  const speedElem = document.querySelector('.open')
+  if(speedElem) speedElem.textContent = 'Play'
+  speedElem.style.color = 'red'
+ })
+
+ document.addEventListener("DOMContentLoaded", function () {
+  const signInBtn = document.getElementById('signInBtn')
+  if(signInBtn) signInBtn.style.backgroundColor = 'red'
+  signInBtn.textContent = 'Welcome'
+ })
+
+ document.addEventListener("DOMContentLoaded", function(){
+  const h2Elem = document.getElementById('slow')
+  h2Elem.style.color = 'green'
+  h2Elem.style.backgroundColor ='orange'
+  })
